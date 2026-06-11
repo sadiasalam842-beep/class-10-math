@@ -1,0 +1,6 @@
+{
+  "name": "SSC Firestorm Classroom",
+  "description": "Interactive Algebraic General Mathematics slides dashboard with an AI hand-drawing-to-font conversion board for SSC Firestorm class.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
